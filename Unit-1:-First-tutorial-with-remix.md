@@ -1,5 +1,5 @@
-# Resources
+## Resources
 
-# Videos
+## Videos
 
-# Exercises
+## Exercises
